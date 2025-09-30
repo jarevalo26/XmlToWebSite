@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitio-personal>
+  <metadatos>
+    <titulo>Ana Martínez - Diseñadora UX/UI</titulo>
+    <descripcion>Portfolio de Ana Martínez - Diseñadora UX/UI especializada en experiencias digitales</descripcion>
+    <autor>Ana Martínez</autor>
+    <email>ana.martinez@ejemplo.com</email>
+    <codigo-estudiante>uo555444</codigo-estudiante>
+    <año>2025</año>
+    <idioma>es</idioma>
+  </metadatos>
+
+  <tema>
+    <colores>
+      <primario>#6B46C1</primario>
+      <secundario>#553C9A</secundario>
+      <acento>#F59E0B</acento>
+      <fondo>#F3F4F6</fondo>
+    </colores>
+    <fuente>Helvetica, Arial, sans-serif</fuente>
+  </tema>
+
+  <navegacion>
+    <item href="index.html" activo="true">Inicio</item>
+    <item href="sobre-mi.html">Sobre mí</item>
+    <item href="aficiones.html">Intereses</item>
+    <item href="proyectos.html">Portfolio</item>
+  </navegacion>
+
+  <pagina nombre="index" titulo="Bienvenido a mi portfolio">
+    <seccion tipo="introduccion">
+      <titulo>Hola, soy Ana Martínez</titulo>
+      <foto-perfil>
+        <ruta>images/ana-martinez.jpg</ruta>
+        <alt>Fotografía de Ana Martínez, diseñadora UX/UI especializada en experiencias digitales</alt>
+        <ancho>300</ancho>
+        <alto>300</alto>
+        <pie>Ana Martínez - Diseñadora UX/UI</pie>
+      </foto-perfil>
+      <contenido>
+        <parrafo>Diseñadora UX/UI con pasión por crear experiencias digitales memorables y centradas en el usuario.</parrafo>
+        <parrafo>Combino creatividad, investigación de usuarios y principios de diseño para desarrollar interfaces intuitivas y atractivas.</parrafo>
+      </contenido>
+    </seccion>
+    
+    <seccion tipo="destacados">
+      <titulo>Lo que hago</titulo>
+      <lista>
+        <item icono="🎨">Diseño de Interfaces (UI)</item>
+        <item icono="🔍">Investigación de Usuarios (UX)</item>
+        <item icono="📱">Diseño Responsive y Mobile-First</item>
+        <item icono="✨">Prototipado y Testing</item>
+      </lista>
+    </seccion>
+  </pagina>
+
+  <pagina nombre="sobre-mi" titulo="Sobre mí">
+    <seccion tipo="informacion-personal">
+      <titulo>Información Personal</titulo>
+      <datos-personales>
+        <dato etiqueta="Nombre">Ana</dato>
+        <dato etiqueta="Apellidos">Martínez López</dato>
+        <dato etiqueta="Email" tipo="email">ana.martinez@ejemplo.com</dato>
+        <dato etiqueta="Universidad">Universidad de Oviedo</dato>
+        <dato etiqueta="Código de estudiante">uo555444</dato>
+        <dato etiqueta="Especialización">Diseño UX/UI</dato>
+      </datos-personales>
+    </seccion>
+
+    <seccion tipo="formacion">
+      <titulo>Formación Académica</titulo>
+      <estudio>
+        <nombre>Máster en Diseño de Experiencias Digitales</nombre>
+        <institucion>Universidad de Oviedo</institucion>
+        <estado>En curso (2025)</estado>
+        <descripcion>Especialización en diseño centrado en el usuario, arquitectura de información, prototipado y testing de interfaces.</descripcion>
+      </estudio>
+    </seccion>
+
+    <seccion tipo="objetivos">
+      <titulo>Objetivos Profesionales</titulo>
+      <contenido>
+        <parrafo>Mi objetivo es crear productos digitales que no solo sean visualmente atractivos, sino que resuelvan problemas reales de los usuarios. Me enfoco en:</parrafo>
+        <lista>
+          <item>Diseño centrado en el usuario (UCD)</item>
+          <item>Accesibilidad y diseño inclusivo</item>
+          <item>Sistemas de diseño escalables</item>
+          <item>Colaboración multidisciplinar</item>
+          <item>Innovación en interfaces emergentes</item>
+        </lista>
+      </contenido>
+    </seccion>
+  </pagina>
+
+  <pagina nombre="aficiones" titulo="Mis intereses">
+    <seccion tipo="aficiones">
+      <titulo>Más allá del diseño</titulo>
+      <contenido>
+        <parrafo>Fuera del trabajo, disfruto de actividades que alimentan mi creatividad y me mantienen inspirada:</parrafo>
+      </contenido>
+
+      <aficion icono="📸">
+        <nombre>Fotografía</nombre>
+        <descripcion>La fotografía me ayuda a ver el mundo desde diferentes perspectivas. Me especializo en fotografía urbana y de arquitectura, capturando las líneas, formas y espacios que inspiran mis diseños.</descripcion>
+        <detalle etiqueta="Equipo">Cámara mirrorless Sony, lentes prime 35mm y 50mm</detalle>
+        <detalle etiqueta="Estilo favorito">Minimalismo, arquitectura, street photography</detalle>
+      </aficion>
+
+      <aficion icono="🎭">
+        <nombre>Teatro y Artes Escénicas</nombre>
+        <descripcion>Asistir a obras de teatro me permite apreciar el storytelling en su forma más pura. El teatro me enseña sobre narrativa, emoción y cómo guiar la atención del público - lecciones directamente aplicables al diseño UX.</descripcion>
+        <detalle etiqueta="Géneros favoritos">Teatro contemporáneo, improvisación, teatro experimental</detalle>
+      </aficion>
+
+      <aficion icono="🧘‍♀️">
+        <nombre>Yoga y Meditación</nombre>
+        <descripcion>Practico yoga y meditación para mantener el balance entre creatividad y productividad. Estas prácticas me ayudan a mantener la mente clara y enfocada durante los proyectos exigentes.</descripcion>
+        <detalle etiqueta="Práctica">Vinyasa Flow, Yin Yoga, Meditación mindfulness</detalle>
+      </aficion>
+
+      <aficion icono="✍️">
+        <nombre>Escritura Creativa</nombre>
+        <descripcion>Escribo relatos cortos y ensayos sobre diseño y tecnología. La escritura me permite articular ideas complejas y mejorar mis habilidades de comunicación, esenciales para documentar procesos de diseño.</descripcion>
+        <detalle etiqueta="Temas">Diseño, tecnología, cultura digital, experiencias humanas</detalle>
+      </aficion>
+    </seccion>
+  </pagina>
+
+  <pagina nombre="proyectos" titulo="Portfolio de proyectos">
+    <seccion tipo="proyectos">
+      <titulo>Proyectos Destacados</titulo>
+      <contenido>
+        <parrafo>Una selección de proyectos que demuestran mi enfoque en diseño centrado en el usuario:</parrafo>
+      </contenido>
+
+      <proyecto>
+        <nombre>App de Meditación "Mindful"</nombre>
+        <tecnologias>Figma, Adobe XD, Principle, User Research, Usability Testing</tecnologias>
+        <descripcion>Diseño completo de una aplicación móvil de meditación guiada. Incluye investigación de usuarios, wireframes, prototipo interactivo y testing con usuarios reales.</descripcion>
+        <caracteristicas>
+          <item>Investigación cualitativa con 15 usuarios</item>
+          <item>Sistema de diseño completo con componentes reutilizables</item>
+          <item>Prototipo de alta fidelidad con microinteracciones</item>
+          <item>Testing A/B de flujos de onboarding</item>
+          <item>Diseño accesible (WCAG 2.1 AA)</item>
+        </caracteristicas>
+        <estado>Terminado</estado>
+      </proyecto>
+
+      <proyecto>
+        <nombre>Rediseño de Dashboard Empresarial</nombre>
+        <tecnologias>Sketch, InVision, Maze, Analytics, Heatmaps</tecnologias>
+        <descripcion>Rediseño completo de un dashboard empresarial para mejorar la experiencia de usuarios avanzados. Proyecto basado en datos analíticos y feedback de usuarios.</descripcion>
+        <caracteristicas>
+          <item>Análisis de métricas existentes y pain points</item>
+          <item>Card sorting y arquitectura de información</item>
+          <item>Diseño de visualizaciones de datos complejas</item>
+          <item>Reducción del 40% en tiempo de completar tareas clave</item>
+          <item>Aumento del 25% en satisfacción del usuario</item>
+        </caracteristicas>
+        <estado>Terminado</estado>
+      </proyecto>
+
+      <proyecto>
+        <nombre>Sistema de Diseño "Clarity"</nombre>
+        <tecnologias>Figma, Storybook, React, Documentation</tecnologias>
+        <descripcion>Creación de un sistema de diseño escalable para una startup tecnológica. Incluye componentes, patrones, guidelines y documentación completa.</descripcion>
+        <caracteristicas>
+          <item>Librería de 50+ componentes reutilizables</item>
+          <item>Tokens de diseño para colores, tipografía y espaciado</item>
+          <item>Documentación interactiva con Storybook</item>
+          <item>Guidelines de accesibilidad y mejores prácticas</item>
+          <item>Colaboración entre diseño y desarrollo</item>
+        </caracteristicas>
+        <estado>Terminado</estado>
+      </proyecto>
+
+      <proyecto>
+        <nombre>E-commerce Sustainable Fashion</nombre>
+        <tecnologias>Figma, Adobe Illustrator, Hotjar, Google Analytics</tecnologias>
+        <descripcion>Diseño de experiencia completa para una tienda online de moda sostenible. Enfoque en storytelling de marca y experiencia de compra emocional.</descripcion>
+        <caracteristicas>
+          <item>Journey mapping de cliente end-to-end</item>
+          <item>Diseño de interfaz con fuerte identidad de marca</item>
+          <item>Optimización del checkout (reducción 30% abandono)</item>
+          <item>Integración de reviews y contenido generado por usuarios</item>
+          <item>Responsive design para mobile, tablet y desktop</item>
+        </caracteristicas>
+        <estado>Terminado</estado>
+      </proyecto>
+
+      <proyecto>
+        <nombre>Portal Educativo Accesible</nombre>
+        <tecnologias>Figma, Accessibility Tools, Screen Readers, ARIA</tecnologias>
+        <descripcion>Diseño de plataforma educativa con fuerte énfasis en accesibilidad universal. Proyecto enfocado en hacer el aprendizaje accesible para todos.</descripcion>
+        <caracteristicas>
+          <item>Cumplimiento WCAG 2.1 AAA</item>
+          <item>Testing con usuarios con diferentes capacidades</item>
+          <item>Soporte para lectores de pantalla y navegación por teclado</item>
+          <item>Opciones de personalización (contraste, tamaño de fuente)</item>
+          <item>Documentación de patrones de accesibilidad</item>
+        </caracteristicas>
+        <estado>Terminado</estado>
+      </proyecto>
+    </seccion>
+  </pagina>
+</sitio-personal>

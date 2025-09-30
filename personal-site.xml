@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitio-personal>
+  <metadatos>
+    <titulo>John Arevalo - Página Personal</titulo>
+    <descripcion>Página personal de John Arevalo - Desarrollador web</descripcion>
+    <autor>John Arevalo</autor>
+    <email>uo312232@uniovi.es</email>
+    <codigo-estudiante>uo312232</codigo-estudiante>
+    <año>2025</año>
+    <idioma>es</idioma>
+  </metadatos>
+
+  <tema>
+    <colores>
+      <primario>#0066cc</primario>
+      <secundario>#004c99</secundario>
+      <acento>#ffcc00</acento>
+      <fondo>#f8f9fa</fondo>
+    </colores>
+    <fuente>Arial, sans-serif</fuente>
+  </tema>
+
+  <navegacion>
+    <item href="index.html" activo="true">Inicio</item>
+    <item href="sobre-mi.html">Sobre mí</item>
+    <item href="aficiones.html">Aficiones</item>
+    <item href="proyectos.html">Proyectos</item>
+  </navegacion>
+
+  <pagina nombre="index" titulo="Bienvenido a mi página personal">
+    <seccion tipo="introduccion">
+      <titulo>¡Hola! Soy John Arevalo</titulo>
+      <foto-perfil>
+        <ruta>images/foto-perfil.JPG</ruta>
+        <alt>Fotografía de John Arevalo, estudiante de Máster en Ingeniería Web</alt>
+        <ancho>300</ancho>
+        <alto>300</alto>
+        <pie>John Arevalo - Ingeniero Desarrollador</pie>
+      </foto-perfil>
+      <contenido>
+        <parrafo>Bienvenido a mi página personal. Aquí encontrarás información sobre mí, mis aficiones y los proyectos en los que he trabajado.</parrafo>
+        <parrafo>Soy estudiante de máster apasionado por el desarrollo web y la tecnología. Me gusta crear soluciones innovadoras y aprender nuevas tecnologías constantemente.</parrafo>
+      </contenido>
+    </seccion>
+    
+    <seccion tipo="destacados">
+      <titulo>Destacados</titulo>
+      <lista>
+        <item icono="📚">Estudiante de Máster en Ingenieria Web</item>
+        <item icono="💻">Desarrollador frontend y backend</item>
+        <item icono="🏔️">Amante del senderismo</item>
+      </lista>
+    </seccion>
+  </pagina>
+
+  <pagina nombre="sobre-mi" titulo="Sobre mí">
+    <seccion tipo="informacion-personal">
+      <titulo>Información Personal</titulo>
+      <datos-personales>
+        <dato etiqueta="Nombre">John Albeiro</dato>
+        <dato etiqueta="Apellidos">Arevalo Tarazona</dato>
+        <dato etiqueta="Email" tipo="email">uo312232@uniovi.es</dato>
+        <dato etiqueta="Universidad">Universidad de Oviedo</dato>
+        <dato etiqueta="Código de estudiante">uo312232</dato>
+      </datos-personales>
+    </seccion>
+
+    <seccion tipo="formacion">
+      <titulo>Formación Académica</titulo>
+      <estudio>
+        <nombre>Máster en Ingeniería Web</nombre>
+        <institucion>Universidad de Oviedo</institucion>
+        <estado>En curso (2025)</estado>
+        <descripcion>Especialización en tecnologías web modernas, desarrollo frontend y backend, y arquitectura de aplicaciones web.</descripcion>
+      </estudio>
+    </seccion>
+
+    <seccion tipo="objetivos">
+      <titulo>Objetivos Profesionales</titulo>
+      <contenido>
+        <parrafo>Mi objetivo es convertirme en un desarrollador web full-stack competente, capaz de crear aplicaciones web modernas, escalables y centradas en el usuario. Me interesa especialmente:</parrafo>
+        <lista>
+          <item>Desarrollo de aplicaciones web responsivas</item>
+          <item>Arquitectura de software limpia y mantenible</item>
+          <item>Experiencia de usuario (UX/UI)</item>
+          <item>Tecnologías emergentes en desarrollo web</item>
+        </lista>
+      </contenido>
+    </seccion>
+  </pagina>
+
+  <pagina nombre="aficiones" titulo="Mis aficiones">
+    <seccion tipo="aficiones">
+      <titulo>Mis Pasatiempos Favoritos</titulo>
+      <contenido>
+        <parrafo>En mi tiempo libre disfruto de diversas actividades que me ayudan a relajarme y seguir aprendiendo:</parrafo>
+      </contenido>
+
+      <aficion icono="💻">
+        <nombre>Programación Personal</nombre>
+        <descripcion>La programación no es solo mi carrera, también es mi pasión. En mi tiempo libre trabajo en proyectos personales, experimento con nuevas tecnologías y contribuyo a proyectos open source.</descripcion>
+        <detalle etiqueta="Lenguajes favoritos">C# con .NET, TypeScript (Angular), PLS-SQL (Oracle) y T-SQL (Sql Server)</detalle>
+      </aficion>
+
+      <aficion icono="🏔️">
+        <nombre>Senderismo</nombre>
+        <descripcion>Me encanta estar en contacto con la naturaleza. El senderismo me permite desconectar de la tecnología, ejercitarme y disfrutar de paisajes increíbles.</descripcion>
+        <detalle etiqueta="Rutas favoritas">El Cañón del Chicamocha, Sendero Ecológico La Flora (Milla Verde), Bajos de Pan de Azúcar Trail y la Ruta Las Colinas</detalle>
+        <video>
+          <titulo>Mi ruta de senderismo soñada: La Ruta del Cares en Picos de Europa</titulo>
+          <url>https://www.youtube.com/embed/QDmU3QhhR6k</url>
+          <descripcion>La Ruta del Cares, conocida como "La Garganta Divina", es una de las rutas de senderismo más espectaculares de España que espero recorrer pronto.</descripcion>
+        </video>
+      </aficion>
+
+      <aficion icono="🪗">
+        <nombre>Escuchar Música</nombre>
+        <descripcion>Me encanta escuchar música, especialmente el vallenato, tocar el acordeón es uno de mis sueños pendientes por cumplir. Mi genero musical preferido es el vallenato, especialmente el vallenato romantico, ayuda a relajarme después de largas jornadas de estudio o trabajo.</descripcion>
+        <detalle etiqueta="Estilos preferidos">Vallenato, Rancheras y Música tradicional</detalle>
+      </aficion>
+
+      <aficion icono="📚">
+        <nombre>Lectura de Ciencia Ficción</nombre>
+        <descripcion>Soy un gran aficionado a los libros de ciencia ficción. Me fascina explorar mundos futuros, tecnologías avanzadas y las posibilidades infinitas que nos presenta este género.</descripcion>
+        <detalle etiqueta="Autores favoritos">Isaac Asimov, Philip K. Dick, Arthur C. Clarke</detalle>
+      </aficion>
+    </seccion>
+  </pagina>
+
+  <pagina nombre="proyectos" titulo="Proyectos desarrollados">
+    <seccion tipo="proyectos">
+      <titulo>Portfolio de Proyectos</titulo>
+      <contenido>
+        <parrafo>Aquí puedes ver algunos de los proyectos en los que he trabajado durante mi formación y tiempo libre:</parrafo>
+      </contenido>
+
+      <proyecto>
+        <nombre>Blog Personal</nombre>
+        <tecnologias>HTML5, CSS3 puro</tecnologias>
+        <descripcion>Un blog personal completamente responsive creado desde cero utilizando únicamente HTML semántico y CSS puro. Incluye sistema de navegación, diseño adaptativo y optimización para diferentes dispositivos.</descripcion>
+        <caracteristicas>
+          <item>Diseño responsive sin frameworks</item>
+          <item>HTML semántico y accesible</item>
+          <item>CSS Grid y Flexbox para el layout</item>
+          <item>Optimizado para SEO</item>
+        </caracteristicas>
+        <estado>Terminado</estado>
+      </proyecto>
+
+      <proyecto>
+        <nombre>Procesador Estadístico</nombre>
+        <tecnologias>JavaScript ES6+, TypeScripts, WebAssembly (Rust), HTML5, CSS3</tecnologias>
+        <descripcion>Motor de procesamiento de alto rendimiento que realiza análisis estadístico masivo de documentos CDA con capacidades de benchmarking integradas.</descripcion>
+        <caracteristicas>
+          <item>Procesamiento masivo de documentos</item>
+          <item>Análisis estadístico de patrones clínicos</item>
+          <item>Benchmarking de rendimiento en tiempo real</item>
+          <item>Agregación de datos de múltiples fuentes</item>
+        </caracteristicas>
+        <estado>Terminado</estado>
+      </proyecto>
+
+      <proyecto>
+        <nombre>Validador y Extractor</nombre>
+        <tecnologias>HTML5, CSS3, JavaScript, CSS Grid, Flexbox</tecnologias>
+        <descripcion>Aplicación especializada en la validación de estructura y contenido de documentos CDA, con capacidades avanzadas de extracción de datos clínicos específicos.</descripcion>
+        <caracteristicas>
+          <item>Validación de esquemas XML y estructura CDA</item>
+          <item>Extracción de datos Clínicos del paciente</item>
+          <item>Identificación de secciones clínicas</item>
+          <item>Generación de reportes de validación</item>
+          <item>Cross-browser compatibility</item>
+        </caracteristicas>
+        <estado>Terminado</estado>
+      </proyecto>
+
+      <proyecto>
+        <nombre>Analizador Semántico</nombre>
+        <tecnologias>TypeScript, HTML5, CSS3</tecnologias>
+        <descripcion>Herramienta de análisis semántico profundo que transforma documentos CDA en estructuras de datos optimizadas para análisis clínico.</descripcion>
+        <caracteristicas>
+          <item>Análisis semántico de contenido clínico</item>
+          <item>Identificación de dominios clínicos</item>
+          <item>Mapeo de terminologías estándar</item>
+          <item>Transformación a formato JSON estructurado</item>
+          <item>Estadísticas de Transformación</item>
+        </caracteristicas>
+        <estado>Terminado</estado>
+      </proyecto>
+    </seccion>
+  </pagina>
+</sitio-personal>

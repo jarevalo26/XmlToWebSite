@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+  
+  <!-- Elemento raíz -->
+  <xs:element name="sitio-personal">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="metadatos" type="MetadatosType"/>
+        <xs:element name="tema" type="TemaType"/>
+        <xs:element name="navegacion" type="NavegacionType"/>
+        <xs:element name="pagina" type="PaginaType" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- Metadatos -->
+  <xs:complexType name="MetadatosType">
+    <xs:sequence>
+      <xs:element name="titulo" type="xs:string"/>
+      <xs:element name="descripcion" type="xs:string"/>
+      <xs:element name="autor" type="xs:string"/>
+      <xs:element name="email" type="EmailType"/>
+      <xs:element name="codigo-estudiante" type="xs:string"/>
+      <xs:element name="año" type="xs:gYear"/>
+      <xs:element name="idioma" type="xs:language" default="es"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Tipo Email -->
+  <xs:simpleType name="EmailType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[^@]+@[^@]+\.[^@]+"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Tema -->
+  <xs:complexType name="TemaType">
+    <xs:sequence>
+      <xs:element name="colores" type="ColoresType"/>
+      <xs:element name="fuente" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="ColoresType">
+    <xs:sequence>
+      <xs:element name="primario" type="ColorHexType"/>
+      <xs:element name="secundario" type="ColorHexType"/>
+      <xs:element name="acento" type="ColorHexType"/>
+      <xs:element name="fondo" type="ColorHexType"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:simpleType name="ColorHexType">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="#[0-9A-Fa-f]{6}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Navegación -->
+  <xs:complexType name="NavegacionType">
+    <xs:sequence>
+      <xs:element name="item" type="NavItemType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="NavItemType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="href" type="xs:string" use="required"/>
+        <xs:attribute name="activo" type="xs:boolean" default="false"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Página -->
+  <xs:complexType name="PaginaType">
+    <xs:sequence>
+      <xs:element name="seccion" type="SeccionType" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="nombre" type="xs:string" use="required"/>
+    <xs:attribute name="titulo" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Sección -->
+  <xs:complexType name="SeccionType">
+    <xs:sequence>
+      <xs:element name="titulo" type="xs:string" minOccurs="0"/>
+      <xs:element name="foto-perfil" type="FotoPerfilType" minOccurs="0"/>
+      <xs:element name="contenido" type="ContenidoType" minOccurs="0"/>
+      <xs:element name="lista" type="ListaType" minOccurs="0"/>
+      <xs:element name="datos-personales" type="DatosPersonalesType" minOccurs="0"/>
+      <xs:element name="estudio" type="EstudioType" minOccurs="0"/>
+      <xs:element name="aficion" type="AficionType" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="proyecto" type="ProyectoType" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="tipo" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Foto de Perfil -->
+  <xs:complexType name="FotoPerfilType">
+    <xs:sequence>
+      <xs:element name="ruta" type="xs:string"/>
+      <xs:element name="alt" type="xs:string"/>
+      <xs:element name="ancho" type="xs:positiveInteger"/>
+      <xs:element name="alto" type="xs:positiveInteger"/>
+      <xs:element name="pie" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Contenido -->
+  <xs:complexType name="ContenidoType">
+    <xs:choice maxOccurs="unbounded">
+      <xs:element name="parrafo" type="xs:string"/>
+      <xs:element name="lista" type="ListaType"/>
+    </xs:choice>
+  </xs:complexType>
+
+  <!-- Lista -->
+  <xs:complexType name="ListaType">
+    <xs:sequence>
+      <xs:element name="item" type="ListaItemType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="ListaItemType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="icono" type="xs:string"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Datos Personales -->
+  <xs:complexType name="DatosPersonalesType">
+    <xs:sequence>
+      <xs:element name="dato" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:string">
+              <xs:attribute name="etiqueta" type="xs:string" use="required"/>
+              <xs:attribute name="tipo" type="xs:string" default="text"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Estudio -->
+  <xs:complexType name="EstudioType">
+    <xs:sequence>
+      <xs:element name="nombre" type="xs:string"/>
+      <xs:element name="institucion" type="xs:string"/>
+      <xs:element name="estado" type="xs:string"/>
+      <xs:element name="descripcion" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Afición -->
+  <xs:complexType name="AficionType">
+    <xs:sequence>
+      <xs:element name="nombre" type="xs:string"/>
+      <xs:element name="descripcion" type="xs:string"/>
+      <xs:element name="detalle" minOccurs="0" maxOccurs="unbounded">
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:string">
+              <xs:attribute name="etiqueta" type="xs:string" use="required"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="video" type="VideoType" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="icono" type="xs:string"/>
+  </xs:complexType>
+
+  <!-- Video -->
+  <xs:complexType name="VideoType">
+    <xs:sequence>
+      <xs:element name="titulo" type="xs:string"/>
+      <xs:element name="url" type="xs:anyURI"/>
+      <xs:element name="descripcion" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Proyecto -->
+  <xs:complexType name="ProyectoType">
+    <xs:sequence>
+      <xs:element name="nombre" type="xs:string"/>
+      <xs:element name="tecnologias" type="xs:string"/>
+      <xs:element name="descripcion" type="xs:string"/>
+      <xs:element name="caracteristicas" type="ListaType"/>
+      <xs:element name="estado" type="xs:string"/>
+    </xs:sequence>
+  </xs:complexType>
+
+</xs:schema>
